@@ -3,7 +3,7 @@ Here we have a very non-exhaustive list of tools to help the process of semantic
 Note that semanticization can only be manual or semiautomatic..because if a fully automatic tool could exist..then the data would already be semantic by definition! XD
 
 ==For PDF sources (with text annotations)==
-PDFs are ''by far'' the most common format for technical data that needs to be semanticized!  From scientific papers to reference books to datasheets of electronic components to device protocol specifications (eg, USB) and on.  Even if no one prints them out anymore, it seems people prefer their technical data paginated and typeset (perhaps simply because it makes a concise single file that's easy to open, unlike HTML + images in a zip file, and gives a sense of being set in stone (because it's intentionally desemanticized from the original LaTeX or Word document))
+PDFs are ''by far'' the most common format for technical data that needs to be semanticized!  From scientific papers to reference books to datasheets of electronic components to device protocol specifications (eg, USB) and on, people love their PDFs for official-looking things.  Even if no one prints them out anymore at any stage of the process, it seems people prefer their technical data paginated and typeset (perhaps simply because it makes a concise single file that's easy to open, unlike HTML + images in a zip file, and gives a sense of being set in stone (because it's intentionally desemanticized from the original LaTeX or Word document))
 
 * [/PuppyPi/pdfmonkey PDF Monkey] — A tool made by [/PuppyPi the original author of this] specifically for helping to semanticize data from PDF files!
 * Any normal PDF reader (I don't think we need to make a list of those for you XD )
