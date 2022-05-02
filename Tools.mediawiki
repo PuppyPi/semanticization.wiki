@@ -1,0 +1,42 @@
+Here we have a very non-exhaustive list of tools to help the process of semanticization!
+
+Note that semanticization can only be manual or semiautomatic..because if a fully automatic tool could exist..then the data would already be semantic by definition! XD
+
+==For PDF sources==
+* [[PDF Monkey|https://github.com/PuppyPi/pdfmonkey]] — A tool made by [[the original author of this|https://github.com/PuppyPi/]] specifically for helping to semanticize data from PDF files!
+* Any normal PDF reader (I don't think we need to make a list of those for you XD )
+
+==For non-PDF Vector image sources==
+Examples of vector graphics formats include 
+* (If anyone knows of any "O"CR for this, let us know!  Sometimes PDFs don't have text annotations and so might as well be SVGs!)
+
+
+==For Raster image sources==
+Raster images are often what's produced from [[digitization]] (eg, photos and scannings), though they can be produced (infuriatingly) from semantic data, de-semanticizing it! (eg, screenshots)
+
+Example formats you're probably already familiar with include [[JPEG|https://en.wikipedia.org/wiki/JPEG]], [[PNG|https://en.wikipedia.org/wiki/Portable_Network_Graphics]], [[Windows Bitmap|https://en.wikipedia.org/wiki/BMP_file_format]], [[TIFF|https://en.wikipedia.org/wiki/TIFF]], etc.
+
+===Of Text===
+When it's an image of text, this is an entire field of computer science called [[Optical Character Recognition (OCR)|https://en.wikipedia.org/wiki/Optical_character_recognition]]
+* (Todo, add links to open-source and freeware closed-source OCR tools!)
+
+===Of Lineart===
+When it's an image of line-art diagrams (such as graphs of scientific data), this is also a whole thing though idk the name.
+* [[Inkscape|https://inkscape.org/]] contains an implementation of this under Path → Trace Bitmap
+
+
+==For (Unnecessary sources)==
+These sources are already semantic or almost semantic!
+If they aren't fully semantic, it's not because the form of the data is the barrier, but whoever wrote it was very inconsistent or made typos that a human needs to fix XD
+
+* Spreadsheets — Spreadsheets (including .csv's) are usually the *output* of semanticization! XD  But as it says above, sometimes people are very inconsistent and further processing is needed to make it '''''perfectly''''' self-consistent (as computers/math/machines require).
+** LibreOffice
+** Gnumeric
+** etc.
+
+* HTML — HTML is an intrinsically semantic format, however, it may contain unsemantic data embedded in it, like raster images.
+** Web browsers are usually all you need!  Particularly if you know that holding down Control while selecting allows you to select cells of a table and paste it into 
+** Parser libraries for writing your own tools
+*** [[BeautifulSoup|https://www.crummy.com/software/BeautifulSoup/]] (Python)
+*** [[JSoup|https://jsoup.org/]] (Java)
+*** etc.
