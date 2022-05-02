@@ -9,5 +9,5 @@ Here is a brief table of contents:
 * [[Uses]] — Things that use the data that is the product of semanticization!
 * [[Projects]] — A listing of semanticization projects!! :D
 * [[Datasets]] — And a listing of repositories of fully-semantic data!! :D
-
+<br>
 (Note that the last four help avoid semanticizing things unnecessarily XD)
