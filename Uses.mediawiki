@@ -1,0 +1,25 @@
+TODO: Flush out more<br/>
+(I just need this page and its sections to make links from README.md ^^' )
+
+==Converters==
+These preserve the [[abstract meaning]] of the information but simply convert from one concrete representation (eg, file format) to another.
+
+==Transformers==
+These transform the [[Abstract meaning|actual meaning]] of the information!
+
+==Analyzers==
+These extract much simpler information from semantic data (eg, the statistical frequency with which words conveying extreme emotion are present in tweets of a given hashtag as a plot across time XD, which would use, say, the [https://www.pubnub.com/blog/twitter-firehose-realtime-tweet-stream-analysis/ Twitter Firehose])
+
+==Code generators==
+The sweet and lovely nectar of all automation, letting machines do mechanical, mind-numbing, soul-wrenching work XD<br/>
+Semantic data (such as file formats and etc.) can allow you to write tools which will ''write other code for you!''  These are the so-called "code generators" :D
+Here are some examples!
+* Binary format parsers / deparsers
+** [https://kaitai.io/ Kaitai Struct]
+** [https://github.com/PuppyPi/structlan Structlan] (not famous, just mine; extremely basic XD )
+** etc.
+* Text parsers
+** [https://www.antlr.org/ ANTLR] (arguably the most famous one, though who knows if it's the most popular)
+** [https://en.wikipedia.org/wiki/Yacc Yacc]
+** [https://javacc.github.io/javacc/ JavaCC]
+** etc.
