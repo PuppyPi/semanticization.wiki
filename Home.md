@@ -4,7 +4,7 @@ While the [https://github.com/PuppyPi/semanticization/ front page] describes wha
 
 Here is a brief table of contents:<br/>
 * [[Tools|Information on tools commonly used to help humans perform semanticization]]
-* [[Uses|Things that use the data that is the product of semanticization!]]
+* [[Uses|Things that use the data that is the product of semanticization]]!
 * [[Sources|Sources of unsemantic data]]
-* [[Natively semantic data|Sources of data that started out semantic!]] (to avoid semanticizing things unnecessarily XD)
-* And most importantly, [[Projects|a listing of semanticization projects!!]] :D
+* [[Natively semantic data|Sources of data that started out semantic]]! (to avoid semanticizing things unnecessarily XD)
+* And most importantly, [[Projects|a listing of semanticization projects]]!! :D
