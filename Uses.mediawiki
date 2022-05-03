@@ -1,5 +1,8 @@
-TODO: Flush out more<br/>
-(I just need this page and its sections to make links from README.md ^^' )
+Ahhhhhh, this is what we do all this work for XD
+
+There are probably an infinite number of uses for semantic data, but some of the most common ones are listed here :)
+
+(TODO: Add more links to actual uses/tools XD')
 
 ==Converters==
 These preserve the [[abstract meaning]] of the information but simply convert from one concrete representation (eg, file format) to another.
